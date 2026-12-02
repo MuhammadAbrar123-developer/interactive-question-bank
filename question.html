@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question and answers</title>
+    <script src="java.js"></script>
+    <style>
+      
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #F1F5F3;
+    color: #1E293B;
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    padding: 35px 8%;
+}
+
+/* Main Heading */
+h1 {
+    background: linear-gradient(135deg, #064E3B, #047857);
+    color: #FFFFFF;
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 800;
+    text-align: center;
+    padding: 25px;
+    height: auto;
+    line-height: 1.4;
+    border-radius: 14px;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(6, 78, 59, 0.15);
+    margin-bottom: 35px;
+}
+
+/* Content Area */
+#content {
+    padding-top: 5px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Question Headings */
+h3 {
+    width: 100%;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    margin-bottom: 12px;
+
+    background: #FFFFFF;
+    color: #064E3B;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    border: 1px solid #DCE8E1;
+    border-left: 5px solid #059669;
+    border-radius: 9px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+}
+
+/* Hover Effect */
+h3:hover {
+    background: #E6F3EC;
+    border-left-color: #064E3B;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(6, 78, 59, 0.09);
+}
+
+/* Answers */
+p {
+    display: none;
+    background: #FFFFFF;
+    color: #475569;
+
+    padding: 22px 25px;
+    margin-bottom: 22px;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.035);
+}
+
+/* Example Text */
+b {
+    color: #047857;
+    font-weight: 700;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 18px 4%;
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 29px;
+        padding: 20px 10px;
+    }
+
+    h3 {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    p {
+        font-size: 14px;
+        padding: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Question Bank</h1>
+    <div id="content">
+       <h3 id="one">Question NO 1: What is program ?? </h3>
+       <p id="onee"> <b>Answer:</b>A set of instruction given to to computer to solve a problem <br> <b>Example :</b> A program to calculate average.
+    </p>
+       <h3 id="two">Question NO 2: What is Software Engineering ?? </h3>
+       <p id="twoo"> <b>Answer:</b>Software Engineering is the application of a systematic, disciplined, and measurable approach to the development, operation, and maintenance of software.
+    </p>
+       <h3 id="three">Question NO 3: What was the Software Crisis? Why did Software Engineering emerge ?? </h3>
+       <p id="threee"><b>Answer:</b> The Software Crisis refers to problems faced during software development, especially in the late 1960s.Software Engineering emerged to solve these problems by introducing proper processes, standards, planning, and measurement. 
+    </p>
+       <h3 id="five">Question NO 4: Why should every flowchart decision have labelled exits? </h3>
+       <p id="fivee"><b>Answer:</b>Answer: Every decision should have labelled exits, such as Yes/No or True/False, so the direction of the process is clear.
+
+It prevents confusion and helps users understand which path to follow.
+
+<b>Example:</b> If marks are 50 or above, the result is Pass; otherwise, it is Fail.
+    </p>
+       <h3 id="four">Question NO 5:What is SDLC? Explain its six phases.</h3>
+       <p id="fourr"><b>Answer:</b>Answer: SDLC stands for Software Development Life Cycle. It is a structured process used to develop software from the initial idea to deployment, maintenance, and retirement. <br>
+
+Its six phases are: <br>
+1. <b>Requirements: </b>Collect and understand user needs. <br>
+2. <b>System Design:</b> Plan the software architecture, modules, database, and interfaces. <br>
+3.<b> Implementation:</b> Write the actual code. <br>
+4. <b>Testing:</b> Check whether the software works correctly. <br>
+5. <b>Deployment:</b> Release the software for users. <br>
+6.<b> Maintenance:</b> Fix problems and improve the software after release. <br>
+    </p>
+
+
+    </div>
+</body>
+</html>
+<script>
+    $(document).ready(function(){
+        $("#one").click(function(){
+            $("#onee").slideToggle(1000);
+        });
+    });
+    $(document).ready(function(){
+        $("#two").click(function(){
+            $("#twoo").slideToggle(1000);
+        });
+    });
+    $(document).ready(function(){
+        $("#three").click(function(){
+            $("#threee").slideToggle(1000);
+        });
+    });
+    $(document).ready(function(){
+        $("#four").click(function(){
+            $("#fourr").slideToggle(1000);
+        });
+    });
+    $(document).ready(function(){
+        $("#five").click(function(){
+            $("#fivee").slideToggle(1000);
+        });
+    });
+</script>
