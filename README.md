@@ -1,7 +1,3 @@
-## Live Demo
-
-[Click here to view the Interactive Question Bank](https://muhammadabrar123-developer.github.io/interactive-question-bank/)
-# Interactive Software Engineering Question Bank
 
 An interactive and responsive educational website designed to present Software Engineering questions and answers in a clean and user-friendly format.
 
@@ -32,3 +28,10 @@ This project was developed as part of my learning journey in front-end web devel
 ---
 
 **Created as a personal learning project.**</Writing
+## Live Demo
+
+[Click here to view the Interactive Question Bank](https://muhammadabrar123-developer.github.io/interactive-question-bank/)
+# Interactive Software Engineering Question Bank
+## Project Preview
+
+![Question Bank Screenshot](screenshot.png)
