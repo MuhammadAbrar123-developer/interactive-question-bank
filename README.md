@@ -32,6 +32,4 @@ This project was developed as part of my learning journey in front-end web devel
 
 [Click here to view the Interactive Question Bank](https://muhammadabrar123-developer.github.io/interactive-question-bank/)
 # Interactive Software Engineering Question Bank
-## Project Preview
-
-![Question Bank Screenshot](Screenshot 2026-12-03 135043.png)
+![Question Bank Screenshot](Screenshot%202026-12-03%20135043.png)
