@@ -34,4 +34,4 @@ This project was developed as part of my learning journey in front-end web devel
 # Interactive Software Engineering Question Bank
 ## Project Preview
 
-![Question Bank Screenshot](screenshot.png)
+![Question Bank Screenshot](Screenshot 2026-12-03 135043.png)
